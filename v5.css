@@ -1,0 +1,17 @@
+﻿#hello{background:radial-gradient(52vw at 72% 58%,rgba(120,255,200,.34),transparent),linear-gradient(120deg,#0b1a16,#153b2c)}
+#hello h1{font-size:clamp(34px,4.4vw,62px)}
+#hello h3{font-size:clamp(16px,1.6vw,23px)}
+#hello p{font-size:14px;max-width:380px;color:#cfe3da}
+#hello button{font-size:14px;padding:12px 28px}
+#hello h1,#hello h3::after{margin-bottom:6px}
+#hello h1{color:#f4f7f6}
+#hello .stage .atom{left:83%;top:30%;width:min(34%,40vh);opacity:.4;filter:none}
+#hello .stage svg.me{filter:brightness(1.14) drop-shadow(0 0 18px rgba(120,255,200,.35))}
+header nav a{font-size:12px;padding:4px 11px}
+header button{font-size:11px;padding:6px 12px}
+.avatar,.avatar:hover{width:80px;height:80px;cursor:default;scale:1;box-shadow:0 0 24px var(--bd)}
+.avatar svg{width:100%;height:100%}
+.mail{max-width:360px;padding:14px;margin-top:14px}
+.mail a{font-size:15px;margin-bottom:10px}
+.mail button{font-size:12px;padding:7px 14px}
+@media(max-width:800px){#hello .stage .atom{top:22%}}

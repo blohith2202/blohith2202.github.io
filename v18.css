@@ -1,0 +1,9 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap');
+
+aside .blx { display:block !important; width:max-content !important; height:auto !important; margin-left:auto !important; margin-right:auto !important; padding:0 0 9px !important; position:relative !important; border:0 !important; background:none !important; box-shadow:none !important; transition:scale .25s }
+aside .blx::before { display:none !important }
+aside .blx span { display:block; padding:0 .14em; font:italic 900 34px/1.1 Orbitron,sans-serif; letter-spacing:-.04em; color:transparent; background:linear-gradient(110deg,#fff 30%,#39E6A0 45%,#e8fff5 50%,#39E6A0 58%,#16b877) 0 0/250% 100%; -webkit-background-clip:text; background-clip:text; filter:drop-shadow(0 0 10px rgba(57,230,160,.65)); animation:blshine 3.5s linear infinite }
+aside .blx::after { content:"" !important; display:block !important; position:absolute !important; left:-8px !important; right:-8px !important; top:auto !important; bottom:0 !important; width:auto !important; height:2px !important; margin:0 !important; background:linear-gradient(90deg,transparent,#39E6A0,#e8fff5,#39E6A0,transparent) !important; box-shadow:0 0 12px rgba(57,230,160,.8) }
+aside .blx:hover { scale:1.08 }
+html.light aside .blx span { background-image:linear-gradient(110deg,#064e36 30%,#079b69 45%,#39E6A0 50%,#079b69 58%,#064e36) }
+@keyframes blshine { from { background-position:100% 0 } to { background-position:-67% 0 } }

@@ -1,0 +1,7 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap");
+html body .bl2.bl2{font-family:Orbitron,Sora,sans-serif!important;font-weight:900!important;font-style:italic;letter-spacing:2px;background:none!important;color:inherit;animation:none!important;filter:none!important;text-shadow:none!important}
+html body .bl2 span{display:inline-block;padding:0 .04em;background-size:250% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:shimmer 2.5s linear infinite}
+html body .bl2 .b{background-image:linear-gradient(105deg,#1fff98 38%,#eafff5 50%,#1fff98 62%)!important;filter:drop-shadow(0 0 8px #1fff98) drop-shadow(0 0 18px rgba(31,255,152,.6))}
+html body .bl2 .l{background-image:linear-gradient(105deg,#fff 38%,#7dffc4 50%,#fff 62%)!important;filter:drop-shadow(0 0 8px rgba(255,255,255,.85)) drop-shadow(0 0 18px rgba(125,255,196,.5));animation-delay:.25s}
+@keyframes shimmer{from{background-position:100% 0}to{background-position:-66.67% 0}}
+@media(prefers-reduced-motion:reduce){html body .bl2 span{animation:none}}

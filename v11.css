@@ -1,0 +1,17 @@
+﻿#v9 .box { left:9.6vw }
+#v9 h1 { font-size:min(6.8vw,13vh) }
+#v9 h2 { font-size:min(2.25vw,4.3vh); margin-top:1vh }
+#v9 hr { width:9.7vw; height:4px; margin:3.5vh 0 }
+#v9 p { font-size:min(1.6vw,3vh); max-width:21.5em; line-height:1.55 }
+html body #v9 #v9go { margin-top:5vh; padding:1.15em 2.6em; font-size:min(1.5vw,2.9vh); border-width:2px }
+
+html body #hello img.v9photo { --px:0px !important }
+html body #hello img.v9photo.out { translate:-7vw 0 }
+html body #hello.gone { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; transform:none !important; filter:none !important; transition:opacity .35s, visibility 0s .35s !important }
+
+@media (max-aspect-ratio:1/1) {
+  #v9 .box { left:8vw }
+  #v9 h1 { font-size:13vw } #v9 h2 { font-size:4.6vw }
+  #v9 p { font-size:3.8vw; max-width:84vw }
+  html body #v9 #v9go { font-size:4.2vw }
+}

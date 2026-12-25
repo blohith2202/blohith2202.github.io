@@ -1,0 +1,25 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap');
+
+#v9 .box { left:13vw; display:flex; flex-direction:column; align-items:flex-start }
+#v9 h1 { font-family:Sora,sans-serif; font-size:min(6.4vw,13.5vh); letter-spacing:-.02em; line-height:1.05 }
+#v9 h1 span { color:#f4faf7; animation:v9rise .5s cubic-bezier(.2,.8,.2,1) calc(var(--i) * 35ms) both, v10white 2.8s ease-in-out calc(1s + var(--i) * .12s) infinite }
+#v9 h1 span:nth-child(n+4) { color:#39E6A0; animation-name:v9rise, v10green }
+#v9 h2 { font-family:Sora,sans-serif; font-weight:600; font-size:min(1.9vw,4vh); margin-top:1.6vh; color:#f4faf7 }
+#v9 em { font-style:normal; font-weight:600; color:#39E6A0 }
+#v9 hr { width:9vw; height:3px; border-radius:3px; margin:3vh 0; background:linear-gradient(90deg,#39E6A0,#b9ffdf) }
+#v9 p { font-family:Inter,sans-serif; font-size:min(1.25vw,2.7vh); max-width:26em; line-height:1.7; color:#d3e6dd }
+
+html body #v9 #v9go { display:flex; align-items:center; justify-content:center; gap:14px; margin-top:4.5vh; width:auto; min-width:0; height:auto; min-height:0; padding:1em 2.4em; font:600 min(1.2vw,2.6vh) Inter,sans-serif; letter-spacing:.03em; color:#eafff5; background:linear-gradient(135deg,rgba(185,255,223,.2),rgba(57,230,160,.07)); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border:1px solid rgba(125,245,190,.6); border-radius:60px; box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -8px 18px rgba(57,230,160,.14), 0 0 22px rgba(57,230,160,.25); transition:translate .2s, box-shadow .25s, border-color .25s }
+html body #v9 #v9go:hover { border-color:#b9ffdf; box-shadow:inset 0 1px 0 rgba(255,255,255,.5), inset 0 -8px 22px rgba(57,230,160,.3), 0 10px 34px rgba(57,230,160,.5) }
+#v9go b { font-weight:400; transition:translate .2s }
+#v9go:hover b { translate:5px 0 }
+
+@keyframes v10green { 0%,40%,100% { color:#39E6A0; text-shadow:0 0 0 transparent } 20% { color:#c9ffe6; text-shadow:0 0 24px rgba(125,255,195,.8) } }
+@keyframes v10white { 0%,40%,100% { color:#f4faf7; text-shadow:0 0 0 transparent } 20% { color:#a8ffd6; text-shadow:0 0 24px rgba(125,255,195,.7) } }
+
+@media (max-aspect-ratio:1/1) {
+  #v9 .box { left:8vw }
+  #v9 h1 { font-size:13vw } #v9 h2 { font-size:4.6vw }
+  #v9 p { font-size:3.6vw; max-width:84vw }
+  html body #v9 #v9go { font-size:4vw }
+}

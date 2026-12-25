@@ -1,0 +1,5 @@
+﻿html body :is(button,.btn,.social a),#hello .txt button{background:linear-gradient(135deg,rgba(57,230,160,.18),rgba(8,45,32,.5));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(57,230,160,.55);border-radius:12px;clip-path:none;color:var(--tx);box-shadow:0 0 16px rgba(57,230,160,.2),inset 0 1px 0 rgba(255,255,255,.14);transition:translate .25s,box-shadow .25s,border-color .25s,background-color .25s,opacity .25s}
+html body :is(button,.btn,.social a):hover,#hello .txt button:hover{translate:0 -3px;transform:none;border-color:#39E6A0;background:linear-gradient(135deg,rgba(57,230,160,.34),rgba(10,70,48,.6));box-shadow:0 8px 26px rgba(57,230,160,.45),inset 0 1px 0 rgba(255,255,255,.22);color:var(--tx)}
+html body button.on-filter,html body .btn.fill,html body button.fill,#hello .txt button{background:linear-gradient(135deg,rgba(57,230,160,.45),rgba(14,100,68,.55))}
+html.light body :is(button,.btn,.social a){background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(7,155,105,.14))}
+html.light body button.on-filter,html.light body .btn.fill,html.light body button.fill{background:rgba(7,155,105,.28)}

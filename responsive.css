@@ -1,0 +1,21 @@
+﻿html body #qg img { filter:brightness(.82) saturate(.9) }
+html body #qg .grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)) }
+html body #qg figure:hover { box-shadow:0 8px 24px rgba(57,230,160,.2) }
+
+@media (max-width:1023px) {
+  html, body { overflow-x:hidden }
+  #overview { display:flex !important; flex-direction:column !important; align-items:stretch !important; padding-left:20px !important; padding-right:20px !important }
+  #overview h1 { font-size:clamp(30px,7vw,56px) !important }
+  section { max-width:100% !important; box-sizing:border-box }
+  section img, section video { max-width:100%; height:auto }
+  section table { display:block; overflow-x:auto }
+}
+
+@media (max-aspect-ratio:1/1) {
+  html body #v9 .box { left:7vw; right:7vw; top:12vh; translate:0 0 }
+  html body #v9 h1 { font-size:12vw !important }
+  html body #v9 h2 { font-size:4.4vw !important }
+  html body #v9 p { font-size:3.7vw !important }
+  html body #v9 #v9go { font-size:4vw !important }
+  html body #hello img.v9photo { position:absolute; left:50%; right:auto; top:auto; bottom:0; width:auto; height:40vh; translate:-50% 0; transform:none }
+}

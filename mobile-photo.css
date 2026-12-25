@@ -1,0 +1,20 @@
+﻿#mphoto { display:none }
+@media (max-width:1100px) {
+  html body #hello img:not(#mphoto) { display:none !important }
+  html body #hello #mphoto { display:block !important; position:absolute; left:50%; bottom:0; translate:-50% 0; width:92vw; height:36vh; object-fit:contain; object-position:center bottom; z-index:2; pointer-events:none; filter:drop-shadow(0 0 20px rgba(57,230,160,.4)) }
+  html body #hello #mphoto.boxed { object-fit:cover; object-position:center top; width:min(92vw,52vh); -webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent); mask-image:radial-gradient(closest-side,#000 55%,transparent); filter:none }
+  html body #v9 .box { left:7vw !important; right:7vw; top:19vh !important; translate:0 0 !important; max-width:86vw }
+  html body #v9 h1 { font-size:min(11vw,8vh) !important }
+  html body #v9 h2 { font-size:min(4.4vw,2.8vh) !important; white-space:normal }
+  html body #v9 hr { margin:2vh 0 !important }
+  html body #v9 p { font-size:max(13px,min(3.6vw,2.1vh)) !important; max-width:30em !important; line-height:1.55 !important }
+  html body #v9 #v9go { font-size:max(13px,min(3.8vw,2vh)) !important; width:auto !important; min-width:0 !important; margin-top:2.5vh !important }
+}
+@media (max-width:1100px) and (min-aspect-ratio:13/10) {
+  html body #v9 .box { left:6vw !important; right:auto; top:24vh !important; max-width:48vw }
+  html body #v9 h1 { font-size:7vw !important }
+  html body #v9 h2 { font-size:2.4vw !important }
+  html body #v9 p { font-size:max(12px,1.6vw) !important }
+  html body #v9 #v9go { font-size:max(12px,1.5vw) !important }
+  html body #hello #mphoto { left:75%; width:46vw }
+}

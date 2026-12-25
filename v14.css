@@ -1,0 +1,12 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap');
+
+#v9 h1 { letter-spacing:.03em !important }
+
+#v9::before { content:"BL"; top:9vh; left:4.5vw; font-family:Orbitron,sans-serif; font-style:italic; letter-spacing:-.06em; padding-right:.12em; color:transparent; background:linear-gradient(105deg,#fff 42%,#39E6A0 52%,#b9ffdf); -webkit-background-clip:text; background-clip:text; filter:drop-shadow(0 0 14px rgba(57,230,160,.55)) }
+#v9::after { content:""; top:calc(9vh + 1.2em); left:4.5vw; width:1.6em; height:3px; border-radius:3px; background:linear-gradient(90deg,#39E6A0,transparent); text-shadow:none }
+
+#hello { isolation:isolate }
+#ribbon { position:absolute; left:0; bottom:0; width:100%; height:30vh; z-index:-1; pointer-events:none; overflow:visible }
+#ribbon path { fill:none; stroke:url(#rg); stroke-width:1.2; vector-effect:non-scaling-stroke }
+#ribbon g { animation:flow 6s ease-in-out infinite alternate; transform-origin:center }
+@keyframes flow { to { transform:translateY(-10px) scaleY(1.08) } }

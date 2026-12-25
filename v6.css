@@ -1,0 +1,29 @@
+﻿#hello{padding-left:8.4%;background:radial-gradient(38vw 46vw at 73% 52%,rgba(80,230,170,.34),transparent 70%),linear-gradient(110deg,#040d0b 35%,#0a2019)}
+#hello .txt{max-width:48%}
+#hello h1{font-size:min(7.5vw,13.5vh);margin:0}
+#hello h1 i{color:hsl(150 62% calc(76% - var(--i)*3.5%));animation:flip .8s calc(var(--i)*.09s) both,hop 5s calc(2s + var(--i)*.09s) infinite}
+#hello h1 i:nth-child(-n+3){color:#eef3f1}
+#hello h3{font-size:min(2.5vw,4.5vh);background:none;color:#eef3f1;-webkit-text-fill-color:currentColor}
+#hello h3 em{font-style:normal;color:#39E6A0}
+#hello h3::after{width:min(9.5vw,160px);margin-top:2.4vh}
+#hello p{font-size:min(1.45vw,2.7vh);max-width:36vw;margin:2.6vh 0 4.4vh;color:#d5e2dd}
+#hello p em{font-style:normal;font-weight:600;color:#39E6A0}
+#hello button{font-size:min(1.3vw,2.4vh);padding:1.1em 2.6em;border-radius:50px;border:2px solid #39E6A0;background:transparent;color:#fff}
+#hello button:hover{background:#39E6A0;color:#04110B;box-shadow:0 0 34px rgba(57,230,160,.6)}
+#hello button span{display:inline-block;margin-left:8px;animation:nudge 1.4s infinite}
+#hello .stage{left:0;width:100%;height:100%;pointer-events:none}
+#hello .stage svg.me{left:auto;right:7%;bottom:0;width:auto;height:91%;aspect-ratio:756/1039;translate:var(--mx,0) 0;filter:brightness(1.14) contrast(1.03) drop-shadow(0 0 26px rgba(90,255,185,.45));animation:rise-in 1.4s .25s cubic-bezier(.2,.8,.2,1) both}
+#hello .atom{position:absolute;translate:calc(-50% - var(--mx,0px)*2) -50%;filter:drop-shadow(0 0 6px #39E6A0)}
+#hello .stage .atom{left:88%;top:44%;width:19vw;opacity:.55}
+#hello>.atom{left:8%;top:15%;width:16vw;opacity:.45}
+#hello .atom>circle{display:block;opacity:.75!important}
+.arc{position:absolute;left:73%;top:58%;width:58vw;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1px solid rgba(57,230,160,.18);box-shadow:0 0 60px rgba(57,230,160,.12),inset 0 0 60px rgba(57,230,160,.12);animation:breathe 6s ease-in-out infinite}
+.wave{position:absolute;bottom:0;width:44vw;fill:none;stroke:#39E6A0;stroke-width:.6;opacity:.3;animation:sway 7s ease-in-out infinite alternate}
+.wave.l{left:-2vw}
+.wave.r{right:-2vw;bottom:6vh;scale:-1 1;animation-delay:-3s}
+@keyframes hop{4%{translate:0 -8px}8%{translate:0 0}}
+@keyframes nudge{50%{translate:6px 0}}
+@keyframes rise-in{from{opacity:0;transform:translateY(60px) scale(.95)}}
+@keyframes breathe{50%{scale:1.05;opacity:.6}}
+@keyframes sway{to{transform:translateY(-18px) skewX(6deg)}}
+@media(max-width:800px){#hello{padding:5vh 24px}#hello .txt{max-width:100%}#hello h1{font-size:14vw}#hello h3{font-size:4.6vw}#hello p{font-size:14px;max-width:100%}#hello button{font-size:14px}#hello .stage svg.me{height:46%;right:50%;translate:50% 0}#hello .atom,.arc{display:none}}

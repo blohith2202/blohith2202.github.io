@@ -1,0 +1,14 @@
+﻿html body :is(.name-grade,#_):is(.name-grade,#_){
+  width:max-content;
+  background:linear-gradient(105deg,#fff 40%,#a8f5d0 50%,#fff 60%) 100% 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  animation:travel 3.5s linear infinite}
+html body :is(.name-grade,#_):is(.name-grade,#_) .grade{
+  background:linear-gradient(105deg,#36e39a 40%,#c4ffe3 50%,#36e39a 60%) 100% 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  animation:travel 3.5s .2s linear infinite}
+@keyframes travel{0%{background-position:100% 0}100%{background-position:-66.67% 0}}
+@media(prefers-reduced-motion:reduce){html body :is(.name-grade,#_):is(.name-grade,#_),html body :is(.name-grade,#_):is(.name-grade,#_) .grade{animation:none}}
+

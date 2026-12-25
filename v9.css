@@ -1,0 +1,27 @@
+﻿#hello .txt, #hello .shine { display:none !important }
+#v9 { position:absolute; inset:0; z-index:5; pointer-events:none; font-family:Sora,sans-serif; text-align:left }
+#v9 .box { position:absolute; left:16.6vw; top:50%; translate:0 -47% }
+#v9 h1 { margin:0; font-size:min(5.7vw,12vh); line-height:1.1; font-weight:800; color:#f4faf7; white-space:nowrap }
+#v9 h1 span { display:inline-block; animation:v9rise .5s cubic-bezier(.2,.8,.2,1) both; animation-delay:calc(var(--i) * 35ms) }
+#v9 h2 { margin:1vh 0 0; font-size:min(1.75vw,3.7vh); font-weight:700; color:#39E6A0; animation:v9up .5s .3s both }
+#v9 hr { width:7.7vw; height:4px; border:0; margin:3vh 0; background:#39E6A0; transform-origin:left; animation:v9line .4s .45s both }
+#v9 p { margin:0; max-width:27vw; font-size:min(1.25vw,2.7vh); line-height:1.75; color:#cfe0d8; animation:v9up .5s .5s both }
+html body #v9 #v9go { pointer-events:auto; position:relative; overflow:hidden; margin-top:5vh; width:18vw; min-width:190px; height:min(3.8vw,8vh); min-height:46px; font:700 min(1.15vw,2.5vh) Sora,sans-serif; color:#04150f; background:#39E6A0; border:2px solid #39E6A0; border-radius:2px; box-shadow:inset 0 0 0 2px #0d3a28; cursor:pointer; animation:v9up .5s .6s backwards; transition:translate .2s, box-shadow .2s }
+html body #v9 #v9go:hover { translate:0 -3px; box-shadow:inset 0 0 0 2px #0d3a28, 0 10px 28px rgba(57,230,160,.4) }
+#v9go::after { content:""; position:absolute; top:0; bottom:0; width:35%; left:-60%; background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent); transition:left .45s }
+#v9go:hover::after { left:130% }
+html body #hello img.v9photo { translate:calc(-7vw + var(--px,0px)) 0; animation:v9photo .8s cubic-bezier(.2,.8,.2,1) backwards !important; transition:translate .2s, opacity .35s }
+#v9 .box { transition:translate .35s, opacity .35s }
+#v9.out .box { translate:-60px -47%; opacity:0 }
+html body #hello img.v9photo.out { translate:4vw 0; opacity:0 }
+@keyframes v9rise { from { opacity:0; translate:0 35px } }
+@keyframes v9up { from { opacity:0; translate:0 18px } }
+@keyframes v9line { from { scale:0 1 } }
+@keyframes v9photo { from { opacity:0; translate:0 0 } }
+@media (max-aspect-ratio:1/1) {
+  #v9 .box { left:8vw; top:8vh; translate:0 0 }
+  #v9 h1 { font-size:12vw } #v9 h2 { font-size:4.4vw }
+  #v9 p { max-width:80vw; font-size:3.6vw }
+  html body #v9 #v9go { width:55vw; font-size:4vw }
+  #v9.out .box { translate:-60px 0 }
+}

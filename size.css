@@ -1,0 +1,5 @@
+﻿@media (min-width:1000px) {
+  html { zoom:1.1 }
+  html body #hello, html body canvas, html body .nozoom { zoom:.90909 }
+  html body aside { height:calc(100vh / 1.1) !important; min-height:0 !important; overflow-y:auto }
+}

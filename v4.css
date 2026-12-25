@@ -1,0 +1,17 @@
+﻿#hello .stage svg.me{position:absolute;left:0;bottom:0;width:100%;height:90%;filter:drop-shadow(0 0 22px rgba(57,230,160,.4));animation:side 1.2s .3s both}
+#hello .stage .atom{top:46%;width:min(100%,96vh);opacity:.85;filter:drop-shadow(0 0 8px var(--ac))}
+#hello h3{font-size:clamp(19px,2.1vw,32px);white-space:nowrap}
+.avatar{cursor:pointer;width:96px;height:96px;transition:.3s}
+.avatar:hover{scale:1.08;box-shadow:0 0 30px var(--ac)}
+.avatar svg{width:100%;height:100%;background:radial-gradient(#1b6b47,#06140f)}
+#me{width:min(92vw,400px);padding:0;overflow:hidden;text-align:center}
+#me[open]{animation:pop .45s}
+#me svg{display:block;width:100%;background:radial-gradient(circle at 50% 40%,#1f7a50,#06140f 75%)}
+#me h2{font:800 52px Sora,sans-serif;color:var(--ac);letter-spacing:6px;margin:12px 0 0}
+#me h2::after{margin:auto}
+#me p{margin:8px 16px}
+#me form{display:block;margin:0 auto 18px}
+.mail{margin-top:20px;max-width:560px;text-align:center}
+.mail a{display:block;font-size:clamp(18px,2.4vw,28px);font-weight:700;color:var(--ac);overflow-wrap:anywhere;margin-bottom:14px}
+@keyframes pop{from{opacity:0;scale:.8}}
+@media(max-width:800px){#hello .stage svg.me{height:100%}#hello h3{white-space:normal}}
